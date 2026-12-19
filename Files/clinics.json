@@ -1,0 +1,30 @@
+[
+  {
+    "Name": "Cardiology Clinic",
+    "Specialty": "Cardiology",
+    "Location": "Building A, Floor 1, Room 101",
+    "Phone": "0225550101",
+    "IsActive": true
+  },
+  {
+    "Name": "Dermatology Clinic",
+    "Specialty": "Dermatology",
+    "Location": "Building A, Floor 3, Room 102",
+    "Phone": "0225550102",
+    "IsActive": true
+  },
+  {
+    "Name": "Pediatrics Clinic",
+    "Specialty": "Pediatrics",
+    "Location": "Building B, Floor 1, Room 201",
+    "Phone": "0225550103",
+    "IsActive": true
+  },
+  {
+    "Name": "Orthopedics Clinic",
+    "Specialty": "Orthopedics",
+    "Location": "Building B, Floor 2, Room 305",
+    "Phone": "0225550104",
+    "IsActive": true
+  }
+]

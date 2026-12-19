@@ -1,0 +1,52 @@
+@ClinicManagement_HostAddress = http://localhost:5100
+
+### Get all clinics -> 200
+GET {{ClinicManagement_HostAddress}}/api/clinics
+Accept: application/json
+
+### Get one clinic -> 200 / 404
+GET {{ClinicManagement_HostAddress}}/api/clinics/1
+Accept: application/json
+
+### Create a clinic -> 201 + Location
+POST {{ClinicManagement_HostAddress}}/api/clinics
+Content-Type: application/json
+
+{
+  "name": "Neurology Clinic",
+  "specialty": "Neurology",
+  "location": "Building C, Floor 1, Room 110",
+  "phone": "0225550105"
+}
+
+### Create with a missing name -> 400 (automatic)
+POST {{ClinicManagement_HostAddress}}/api/clinics
+Content-Type: application/json
+
+{
+  "specialty": "Neurology",
+  "location": "Building C, Floor 1, Room 110",
+  "phone": "0225550105"
+}
+
+### Update a clinic -> 204 / 404
+PUT {{ClinicManagement_HostAddress}}/api/clinics/1
+Content-Type: application/json
+
+{
+  "name": "Cardiology Clinic",
+  "specialty": "Cardiology",
+  "location": "Building A, Floor 2, Room 201",
+  "phone": "0225550101"
+}
+
+### Switch a clinic off (or on) -> 204 / 404
+PATCH {{ClinicManagement_HostAddress}}/api/clinics/1/status
+Content-Type: application/json
+
+{
+  "isActive": false
+}
+
+### Delete a clinic -> 204 / 404
+DELETE {{ClinicManagement_HostAddress}}/api/clinics/1
